@@ -14,7 +14,6 @@ DeepSeek Harness 桌面版（Tauri 桌面壳）
 桌面版安装包见 [Releases 页面](https://github.com/YottaMeta/deepseek-harness/releases)。
 
 - **NSIS 安装包**（推荐）：`DeepSeek Harness Desktop_*.x64-setup.exe`
-- **MSI 安装包**：`DeepSeek Harness Desktop_*.x64_en-US.msi`
 
 ## 功能
 
