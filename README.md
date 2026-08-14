@@ -40,7 +40,11 @@ DeepSeek Harness 桌面版（Tauri 桌面壳）
 ## 使用
 
 安装后桌面版会自动启动 `dsh web` 服务并加载界面。
-数据目录默认位于用户目录下的 `.dsh`（可通过环境变量 `DSH_HOME` 修改）。
+数据目录默认位于用户目录下的 `.dsh` 与 `.agents`，可通过环境变量
+`DSH_HOME`、`DSH_AGENTS_HOME` 修改位置。
+
+迁移、备份、重装系统恢复等详细说明见
+[dsh-data-migration-guide.md](docs/dsh-data-migration-guide.md)。
 
 ## 官方更新后如何更新
 
