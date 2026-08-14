@@ -48,9 +48,3 @@ DeepSeek Harness 桌面版（Tauri 桌面壳）
 npm update -g @deepseek-ai/dsh
 # 重启桌面版即可
 ```
-
-## 配置
-
-| 变量 | 默认值 | 说明 |
-|------|--------|------|
-| `DSH_PORT` | `3080` | dsh web 监听端口 |
